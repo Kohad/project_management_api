@@ -7,7 +7,7 @@ gem "pg", "~> 1.1"
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
 
-gem 'devise-jwt', "~> 0.12.1"
+gem 'devise-jwt', "~> 0.13.0"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 # gem "jbuilder"
 
@@ -49,7 +49,7 @@ group :development, :test do
 end
 
 gem "devise", "~> 4.9"
-gem "devise-jwt", "~> 0.12.1"
+gem "devise-jwt", "~> 0.13.0"
 gem "pundit", "~> 2.5"
 gem "kaminari", "~> 1.2"
 gem "jbuilder", "~> 2.14"
